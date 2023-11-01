@@ -7,10 +7,12 @@
 # Known issues
 1. TBD
 
-# 安裝Apple Apps
+# Release
 
+## Apple
+
+0.0.10
 https://apps.apple.com/app/kingschung-multiplicationtable/id6469836235
-
 
 # 主畫面
 
