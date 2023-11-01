@@ -7,6 +7,11 @@
 # Known issues
 1. TBD
 
+# 安裝Apple Apps
+
+https://apps.apple.com/app/kingschung-multiplicationtable/id6469836235
+
+
 # 主畫面
 
 [[https://github.com/nelsonchung/kingschung_multiplicationtable/blob/main/githubwiki/1_mainpage_ipadpro6.png|alt=Main Page]]
